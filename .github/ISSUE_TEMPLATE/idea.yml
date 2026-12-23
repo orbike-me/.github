@@ -1,0 +1,20 @@
+name: Idea or question
+description: Suggest a change, or ask why something is the way it is
+labels: [question]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea or question
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Which problem does it solve?
+      description: Skip this if you are asking a question
+  - type: input
+    id: experience
+    attributes:
+      label: Do you have experience with it?
+      description: Optional. It helps us ask you the right questions

@@ -1,0 +1,28 @@
+name: I built, printed or measured something
+description: Share a result, also when it did not work
+labels: [result]
+body:
+  - type: input
+    id: what
+    attributes:
+      label: What did you test?
+      placeholder: Plate 07 of the 1:10 model
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened?
+      description: Photos and numbers are welcome
+    validations:
+      required: true
+  - type: textarea
+    id: conditions
+    attributes:
+      label: How did you do it?
+      description: Machine, material, settings, tools
+  - type: input
+    id: credit
+    attributes:
+      label: Name for the contributors list
+      description: Your name or a nickname. Leave empty if you do not want to be listed

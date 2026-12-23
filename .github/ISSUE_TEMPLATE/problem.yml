@@ -1,0 +1,24 @@
+name: Something is wrong
+description: A mistake in a document, drawing, file or program
+labels: [bug]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where is it?
+      description: A file, a report number, a page or a part number
+      placeholder: Report R09, section "Seat support"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and what should it be?
+      description: Add a calculation, a source or a picture if you have one
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Your setup
+      description: Only if it matters, for example a printer, a browser or a compiler
