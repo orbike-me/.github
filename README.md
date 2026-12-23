@@ -12,10 +12,9 @@ This repository holds what all Orbike repositories share:
 | [SECURITY.md](SECURITY.md) | How to report a vulnerability or a safety problem in private |
 | [SUPPORT.md](SUPPORT.md) | Where to ask questions |
 | [GOVERNANCE.md](GOVERNANCE.md) | Who decides, and how |
-| [LICENSING.md](LICENSING.md) | Which licence covers what |
-| [TRADEMARKS.md](TRADEMARKS.md) | Rules for the Orbike name and logo |
+| [LICENSING.md](LICENSING.md) | The licences used in our repositories |
 | [AI_POLICY.md](AI_POLICY.md) | How the project uses AI, and what we expect from AI-assisted contributions |
 
 GitHub shows the code of conduct, contributing guide, security policy, support page and the issue and pull request templates in every public Orbike repository that does not have its own.
 
-Copyright (C) 2026 [Visaroy](https://visaroy.com), see [NOTICE.md](NOTICE.md). The texts here are under [CC BY-SA 4.0](LICENSE). The code of conduct is adapted from the Contributor Covenant and stays under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The logo is covered by [TRADEMARKS.md](TRADEMARKS.md).
+Copyright (C) 2026 [Visaroy](https://visaroy.com), see [NOTICE.md](NOTICE.md). The texts here are under [CC BY-SA 4.0](LICENSE). The code of conduct is adapted from the Contributor Covenant, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
