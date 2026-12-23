@@ -1,0 +1,46 @@
+name: Share your Orbike film
+description: You made a film with yourself on an Orbike? Paste the link and we will show it.
+title: "[Film] "
+labels: ["community film"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for making a film. Paste a link here, not the video file. How to make one: https://orbike.me/make-a-film/
+
+        This form is public. Do not write your address, phone number or e-mail here.
+  - type: input
+    id: link
+    attributes:
+      label: Link to the film
+      description: A public page that opens without signing in. With YouTube we can also add the film to our playlist.
+      placeholder: https://www.youtube.com/watch?v=...
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Name to show with the film
+      description: A name or nickname. We publish it exactly as you write it.
+    validations:
+      required: true
+  - type: textarea
+    id: scene
+    attributes:
+      label: What happens in the film?
+      description: One or two sentences. If you like, add the prompt, so others can learn from it.
+    validations:
+      required: false
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you send it
+      options:
+        - label: I am 18 or older, and nobody under 18 can be recognised in the film or in the photos I used.
+          required: true
+        - label: The person in the photos is me, or everyone who can be recognised agreed to this film being made and published.
+          required: true
+        - label: The film page says that the film was made with AI.
+          required: true
+        - label: Orbike may link to the film, embed it and show it with the name above on orbike.me, Discord and YouTube. The film stays mine, and I can ask for it to be taken down at any time.
+          required: true
