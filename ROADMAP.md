@@ -4,7 +4,7 @@ There are no dates here, because each stage depends on the result of the one bef
 
 ## Done
 
-- Six versions of the 3D model, each with a [report](https://github.com/orbike-me/docs) of its calculations and tests.
+- Seven versions of the 3D model, each with a [report](https://github.com/orbike-me/docs) of its calculations and tests.
 - Firmware logic, schematics and a CAN protocol for the lights and the access guard, [tested on a computer](https://github.com/orbike-me/orbike-electronics).
 - A [1:10 model for 3D printing](https://github.com/orbike-me/orbike-3d-print). Every file slices, but nobody has printed it yet.
 
@@ -24,7 +24,7 @@ The setup for stage 1 is described in [bench-test.md](https://github.com/orbike-
 These do not wait for the electronics:
 
 - **Print the 1:10 model** and tell us which parts do not fit.
-- **Check the strength** of the frame, the lean shaft and the cam. Nobody has calculated it.
+- **Check the strength** of the frame, the lean joints, the cam and the [pedal drive](https://github.com/orbike-me/docs/blob/main/reports/R18-version-7.md). Nobody has calculated it.
 - **Test the riding position** with a simple full-size mock-up. The knees bend more than on a bicycle, and only a person can say if that is comfortable.
 - **Weigh real parts.** The shape of the cam depends on where the centre of mass is, and today's masses are estimates.
 

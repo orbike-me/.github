@@ -15,14 +15,15 @@ Four wheels run hidden under two spheres, and LEDs on the spheres show the rolli
   <a href="https://www.youtube.com/@rideorbike">YouTube</a>
 </p>
 
-<p align="center"><img src="assets/orbike-v6.jpg" alt="Orbike version 6 in a studio render: a helmeted rider sits upright above two black spheres covered in white and blue LEDs" width="800"></p>
+<p align="center"><img src="assets/orbike-v7.1.jpg" alt="Orbike version 7.1 in a studio render: a helmeted rider sits upright above two black spheres covered in white and blue LEDs" width="800"></p>
 
-> **Where we are:** version 6 of the 3D model is finished and the electronics are designed and tested on a computer. Nothing has been built yet. Orbike is not a product and cannot be bought.
+> **Where we are:** version 7.1 of the 3D model is finished, now with a [mechanical pedal drive](https://github.com/orbike-me/docs/blob/main/reports/R18-version-7.md), and the electronics are designed and tested on a computer. Nothing has been built yet. Orbike is not a product and cannot be bought.
 
 ## How it works
 
 - **The rider keeps the balance, not electronics.** The seat, cranks and handlebar form one cradle. It leans on a low shaft, and a cam lifts it as if the pivot lay on the road, where a bicycle touches the tarmac.
 - **Four wheels stay upright.** Two wheels sit close together on each axle. When parked, the seat locks and the vehicle stands by itself.
+- **The pedals drive the rear wheels.** A shaft runs through the hollow lean joint, so it works while the rider leans and even with an empty battery. A 250 W motor assists.
 - **The spheres do not spin.** They are fixed covers. Light imitates the rolling, and its axis follows the steering and the lean.
 
 ## Repositories
