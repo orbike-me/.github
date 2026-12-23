@@ -17,6 +17,8 @@ Four wheels run hidden under two spheres, and LEDs on the spheres show the rolli
 
 <p align="center"><img src="assets/orbike-v7.1.jpg" alt="Orbike version 7.1 in a studio render: a helmeted rider sits upright above two black spheres covered in white and blue LEDs" width="800"></p>
 
+<p align="center">▶ <a href="https://youtu.be/pFDf95ce8Gw"><b>Watch: Sunset Ride in Koszalin</b></a> (AI film, 21 s)<br><sub>Version 7 starts from its pedals and rides through Koszalin, Poland. The place is real, the ride is not.</sub></p>
+
 > **Where we are:** version 7.1 of the 3D model is finished, now with a [mechanical pedal drive](https://github.com/orbike-me/docs/blob/main/reports/R18-version-7.md) and [open to download](https://github.com/orbike-me/docs/tree/main/model), and the electronics are designed and tested on a computer. Nothing has been built yet. Orbike is not a product and cannot be bought.
 
 ## How it works
