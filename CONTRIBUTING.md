@@ -13,7 +13,7 @@ New here? Look for the label `good first issue` in [docs](https://github.com/orb
 
 ## Put yourself on an Orbike
 
-No tools and no code needed: make a short AI film with yourself on an Orbike.
+No tools and no code needed: make a short film with yourself on an Orbike.
 
 1. **Add your photo** in [Higgsfield](https://higgsfield.ai).
 2. **Add our pictures** of the Orbike, a free download.
