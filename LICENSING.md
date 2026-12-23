@@ -1,5 +1,7 @@
 # Licences
 
+Copyright (C) 2026 [Visaroy](https://visaroy.com). Visaroy holds the rights to Orbike and licenses them as described below. Contributors keep the copyright of what they add.
+
 Orbike is open and shared alike: you may use, study, change and sell it, and if you pass on a changed version, you share it under the same terms.
 
 | Part | Licence |
@@ -15,7 +17,7 @@ Each repository has its own licence file, and that file decides if this page say
 
 - **Ride, print or build one for yourself:** go ahead.
 - **Sell something based on Orbike:** you may. Share the source of your version under the same licence, and use your own name and logo.
-- **Use a picture or a text:** credit "Orbike, orbike.me", link to the licence, say what you changed, and share your version under CC BY-SA 4.0.
+- **Use a picture or a text:** credit "Orbike by Visaroy, orbike.me", link to the licence, say what you changed, and share your version under CC BY-SA 4.0.
 - **Contribute:** your work is published under the licence of the files you change.
 
 This page explains our choices. It is not legal advice.

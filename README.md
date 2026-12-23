@@ -18,4 +18,4 @@ This repository holds what all Orbike repositories share:
 
 GitHub shows the code of conduct, contributing guide, security policy, support page and the issue and pull request templates in every public Orbike repository that does not have its own.
 
-The texts here are under [CC BY-SA 4.0](LICENSE). The code of conduct is adapted from the Contributor Covenant and stays under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The logo is covered by [TRADEMARKS.md](TRADEMARKS.md).
+Copyright (C) 2026 [Visaroy](https://visaroy.com), see [NOTICE.md](NOTICE.md). The texts here are under [CC BY-SA 4.0](LICENSE). The code of conduct is adapted from the Contributor Covenant and stays under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The logo is covered by [TRADEMARKS.md](TRADEMARKS.md).
