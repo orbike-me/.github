@@ -53,7 +53,7 @@ No tools and no code needed: make a short AI film with yourself on an Orbike.
 2. **Add our pictures** of the Orbike, a free download.
 3. **Write your own scene** and generate.
 
-Then publish it with #Orbike and [send us the link](https://github.com/orbike-me/orbike-web/issues/new?template=community-film.yml). [Pictures, prompt, tutorials, costs and rules](https://orbike.me/make-a-film/)
+Then publish it with #Orbike and [send us the link](https://github.com/orbike-me/orbike-web/issues/new?template=community-film.yml). [Pictures, prompt, tutorials, costs and rules](https://orbike.me/make-a-film/) See our films on [Higgsfield](https://higgsfield.ai/@prcznsk/projects/orbike).
 
 [Roadmap](https://github.com/orbike-me/.github/blob/main/ROADMAP.md) · [How to contribute](https://github.com/orbike-me/.github/blob/main/CONTRIBUTING.md) · [Code of conduct](https://github.com/orbike-me/.github/blob/main/CODE_OF_CONDUCT.md) · [Contributors](https://github.com/orbike-me/.github/blob/main/CONTRIBUTORS.md) · [Licences](https://github.com/orbike-me/.github/blob/main/LICENSING.md)
 
