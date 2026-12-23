@@ -45,6 +45,16 @@ You do not need to commit to anything. One good answer helps.
 | 3D printing | [Be the first to print the model](https://github.com/orbike-me/orbike-3d-print/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) |
 | Something else | [Say hello on Discord](https://discord.gg/kVjJN4uqZz) |
 
+## Put yourself on an Orbike
+
+No tools and no code needed: make a short AI film with yourself on an Orbike.
+
+1. **Add your photo** in [Higgsfield](https://higgsfield.ai).
+2. **Add our pictures** of the Orbike, a free download.
+3. **Write your own scene** and generate.
+
+Then publish it with #Orbike and [send us the link](https://github.com/orbike-me/orbike-web/issues/new?template=community-film.yml). [Pictures, prompt, tutorials, costs and rules](https://orbike.me/make-a-film/)
+
 [Roadmap](https://github.com/orbike-me/.github/blob/main/ROADMAP.md) · [How to contribute](https://github.com/orbike-me/.github/blob/main/CONTRIBUTING.md) · [Code of conduct](https://github.com/orbike-me/.github/blob/main/CODE_OF_CONDUCT.md) · [Contributors](https://github.com/orbike-me/.github/blob/main/CONTRIBUTORS.md) · [Licences](https://github.com/orbike-me/.github/blob/main/LICENSING.md)
 
 <sub>Designed by <a href="https://visaroy.com">Visaroy™</a>. Texts, pictures, code and 3D models in this project are created with the help of AI tools, and a person makes the decisions; see the <a href="https://github.com/orbike-me/.github/blob/main/AI_POLICY.md">AI policy</a>. The Orbike name and logo are <a href="https://github.com/orbike-me/.github/blob/main/TRADEMARKS.md">not covered by the open licences</a>.</sub>

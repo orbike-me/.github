@@ -11,6 +11,16 @@ Thank you for looking. Orbike is at the model stage, so an experienced opinion i
 
 New here? Look for the label `good first issue` in [docs](https://github.com/orbike-me/docs/issues), [orbike-3d-print](https://github.com/orbike-me/orbike-3d-print/issues) and [orbike-electronics](https://github.com/orbike-me/orbike-electronics/issues).
 
+## Put yourself on an Orbike
+
+No tools and no code needed: make a short AI film with yourself on an Orbike.
+
+1. **Add your photo** in [Higgsfield](https://higgsfield.ai).
+2. **Add our pictures** of the Orbike, a free download.
+3. **Write your own scene** and generate.
+
+Then publish it with #Orbike and [send us the link](https://github.com/orbike-me/orbike-web/issues/new?template=community-film.yml). [Pictures, prompt, tutorials, costs and rules](https://orbike.me/make-a-film/)
+
 ## Before you start
 
 - For a small fix, open a pull request straight away.
