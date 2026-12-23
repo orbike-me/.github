@@ -32,7 +32,7 @@ Four wheels run hidden under two spheres, and LEDs on the spheres show the rolli
 | [docs](https://github.com/orbike-me/docs) | Design reports with calculations, tests and mistakes, and the logo files |
 | [orbike-electronics](https://github.com/orbike-me/orbike-electronics) | LED controller, access guard, schematics, CAN protocol and the app prototype |
 | [orbike-3d-print](https://github.com/orbike-me/orbike-3d-print) | A 1:10 model you can print, with a leaning seat, steering and pedal drive |
-| [website](https://github.com/orbike-me/website) | The source of [orbike.me](https://orbike.me) |
+| [orbike-web](https://github.com/orbike-me/orbike-web) | The source of [orbike.me](https://orbike.me) |
 
 ## Join in
 
