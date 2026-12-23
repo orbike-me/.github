@@ -17,7 +17,7 @@ Four wheels run hidden under two spheres, and LEDs on the spheres show the rolli
 
 <p align="center"><img src="assets/orbike-v7.1.jpg" alt="Orbike version 7.1 in a studio render: a helmeted rider sits upright above two black spheres covered in white and blue LEDs" width="800"></p>
 
-> **Where we are:** version 7.1 of the 3D model is finished, now with a [mechanical pedal drive](https://github.com/orbike-me/docs/blob/main/reports/R18-version-7.md), and the electronics are designed and tested on a computer. Nothing has been built yet. Orbike is not a product and cannot be bought.
+> **Where we are:** version 7.1 of the 3D model is finished, now with a [mechanical pedal drive](https://github.com/orbike-me/docs/blob/main/reports/R18-version-7.md) and [open to download](https://github.com/orbike-me/docs/tree/main/model), and the electronics are designed and tested on a computer. Nothing has been built yet. Orbike is not a product and cannot be bought.
 
 ## How it works
 
@@ -30,7 +30,7 @@ Four wheels run hidden under two spheres, and LEDs on the spheres show the rolli
 
 | Repository | What is inside |
 | --- | --- |
-| [docs](https://github.com/orbike-me/docs) | Design reports with calculations, tests and mistakes, and the logo files |
+| [docs](https://github.com/orbike-me/docs) | Design reports with calculations, tests and mistakes, the version 7.1 Blender model, and the logo files |
 | [orbike-electronics](https://github.com/orbike-me/orbike-electronics) | LED controller, access guard, schematics, CAN protocol and the app prototype |
 | [orbike-3d-print](https://github.com/orbike-me/orbike-3d-print) | A 1:10 model you can print, with a leaning seat, steering and pedal drive |
 | [orbike-web](https://github.com/orbike-me/orbike-web) | The source of [orbike.me](https://orbike.me) |
