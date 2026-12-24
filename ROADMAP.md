@@ -6,7 +6,7 @@ There are no dates here, because each stage depends on the result of the one bef
 
 - Seven versions of the 3D model, each with a [report](https://github.com/orbike-me/docs) of its calculations and tests.
 - Firmware logic, schematics and a CAN protocol for the lights and the access guard, [tested on a computer](https://github.com/orbike-me/orbike-electronics).
-- A [1:10 model for 3D printing](https://github.com/orbike-me/orbike-3d-print). Every file slices, but nobody has printed it yet.
+- A [1:10 model for 3D printing](https://github.com/orbike-me/orbike-3d-print) of version 7.1, with a working pedal drive, and an earlier one of [version 6](https://github.com/orbike-me/orbike-3d-print/tree/v6). Every file slices, but nobody has printed them yet.
 
 ## The path to a vehicle
 
